@@ -1,0 +1,22 @@
+P:5 	 gamma:0.001 	 temperature_l:0.3 	 temperature_p:0.6 	 10 	 100 	 0.0001 	 lmd:0.01 	 beta:0.005 	 acc:0.330638 	 nmi:0.308792 	 pur:0.330638 	 13.7172 	 200 	 num_view:4 
+P:5 	 gamma:0.001 	 temperature_l:0.3 	 temperature_p:0.6 	 10 	 100 	 0.0001 	 lmd:0.01 	 beta:0.005 	 acc:0.610638 	 nmi:0.681201 	 pur:0.664255 	 72.8629 	 200 	 num_view:4 
+P:5 	 gamma:0.001 	 temperature_l:0.3 	 temperature_p:0.6 	 10 	 100 	 0.0001 	 lmd:0.01 	 beta:0.005 	 acc:0.817234 	 nmi:0.821114 	 pur:0.817234 	 134.5527 	 200 	 num_view:4 
+P:5 	 gamma:0.001 	 temperature_l:0.3 	 temperature_p:0.6 	 10 	 100 	 0.0001 	 lmd:0.01 	 beta:0.005 	 acc:0.890851 	 nmi:0.913055 	 pur:0.890851 	 193.8799 	 200 	 num_view:4 
+P:5 	 gamma:0.001 	 temperature_l:0.3 	 temperature_p:0.6 	 10 	 100 	 0.0001 	 lmd:0.01 	 beta:0.005 	 acc:0.950638 	 nmi:0.938646 	 pur:0.950638 	 255.1417 	 200 	 num_view:4 
+P:5 	 gamma:0.001 	 temperature_l:0.3 	 temperature_p:0.6 	 10 	 100 	 0.0001 	 lmd:0.01 	 beta:0.005 	 acc:0.985319 	 nmi:0.970528 	 pur:0.985319 	 318.3083 	 200 	 num_view:4 
+P:5 	 gamma:0.001 	 temperature_l:0.3 	 temperature_p:0.6 	 10 	 100 	 0.0001 	 lmd:0.01 	 beta:0.005 	 acc:0.990000 	 nmi:0.978577 	 pur:0.990000 	 377.6967 	 200 	 num_view:4 
+P:5 	 gamma:0.001 	 temperature_l:0.3 	 temperature_p:0.6 	 10 	 100 	 0.0001 	 lmd:0.01 	 beta:0.005 	 acc:0.993191 	 nmi:0.984779 	 pur:0.993191 	 437.1004 	 200 	 num_view:4 
+P:5 	 gamma:0.001 	 temperature_l:0.3 	 temperature_p:0.6 	 10 	 100 	 0.0001 	 lmd:0.01 	 beta:0.005 	 acc:0.992979 	 nmi:0.984279 	 pur:0.992979 	 496.3897 	 200 	 num_view:4 
+P:5 	 gamma:0.001 	 temperature_l:0.3 	 temperature_p:0.6 	 10 	 100 	 0.0001 	 lmd:0.01 	 beta:0.005 	 acc:0.993404 	 nmi:0.985084 	 pur:0.993404 	 554.0142 	 200 	 num_view:4 
+P:5 	 gamma:0.001 	 temperature_l:0.3 	 temperature_p:0.6 	 10 	 100 	 0.0001 	 lmd:0.01 	 beta:0.005 	 acc:0.993617 	 nmi:0.985323 	 pur:0.993617 	 613.0584 	 200 	 num_view:4 
+P:5 	 gamma:0.001 	 temperature_l:0.3 	 temperature_p:0.6 	 10 	 100 	 0.0001 	 lmd:0.01 	 beta:0.005 	 acc:0.993191 	 nmi:0.984819 	 pur:0.993191 	 670.4075 	 200 	 num_view:4 
+P:5 	 gamma:0.001 	 temperature_l:0.3 	 temperature_p:0.6 	 10 	 100 	 0.0001 	 lmd:0.01 	 beta:0.005 	 acc:0.994255 	 nmi:0.986405 	 pur:0.994255 	 729.6577 	 200 	 num_view:4 
+P:5 	 gamma:0.001 	 temperature_l:0.3 	 temperature_p:0.6 	 10 	 100 	 0.0001 	 lmd:0.01 	 beta:0.005 	 acc:0.993830 	 nmi:0.985658 	 pur:0.993830 	 786.8612 	 200 	 num_view:4 
+P:5 	 gamma:0.001 	 temperature_l:0.3 	 temperature_p:0.6 	 10 	 100 	 0.0001 	 lmd:0.01 	 beta:0.005 	 acc:0.993830 	 nmi:0.985751 	 pur:0.993830 	 844.1177 	 200 	 num_view:4 
+P:5 	 gamma:0.001 	 temperature_l:0.3 	 temperature_p:0.6 	 10 	 100 	 0.0001 	 lmd:0.01 	 beta:0.005 	 acc:0.994043 	 nmi:0.986232 	 pur:0.994043 	 903.9138 	 200 	 num_view:4 
+P:5 	 gamma:0.001 	 temperature_l:0.3 	 temperature_p:0.6 	 10 	 100 	 0.0001 	 lmd:0.01 	 beta:0.005 	 acc:0.994043 	 nmi:0.986243 	 pur:0.994043 	 963.4958 	 200 	 num_view:4 
+P:5 	 gamma:0.001 	 temperature_l:0.3 	 temperature_p:0.6 	 10 	 100 	 0.0001 	 lmd:0.01 	 beta:0.005 	 acc:0.994468 	 nmi:0.987237 	 pur:0.994468 	 1025.1228 	 200 	 num_view:4 
+P:5 	 gamma:0.001 	 temperature_l:0.3 	 temperature_p:0.6 	 10 	 100 	 0.0001 	 lmd:0.01 	 beta:0.005 	 acc:0.994043 	 nmi:0.986587 	 pur:0.994043 	 1083.7875 	 200 	 num_view:4 
+P:5 	 gamma:0.001 	 temperature_l:0.3 	 temperature_p:0.6 	 10 	 100 	 0.0001 	 lmd:0.01 	 beta:0.005 	 acc:0.994255 	 nmi:0.986738 	 pur:0.994255 	 1142.4038 	 200 	 num_view:4 
+P:5 	 gamma:0.001 	 temperature_l:0.3 	 temperature_p:0.6 	 10 	 100 	 0.0001 	 lmd:0.01 	 beta:0.005 	 acc:0.994043 	 nmi:0.986413 	 pur:0.994043 	 1194.0804 	 200 	 num_view:4 
+Total training time: 1194.08s, Average time per epoch: 5.86s
